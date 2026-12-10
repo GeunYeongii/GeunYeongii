@@ -17,63 +17,15 @@
 
 <br>
 
-## 🧭 How I work
+## 🛠️ Skills & Tools
 
-<table>
-<tr>
-<td width="230" valign="top"><b>🗂️ 계획적이고 체계적으로</b></td>
-<td>장비를 들이기 전에 유휴 장비를 먼저 준비하고, 펌웨어 버전마다 생길 수 있는 문제를 직접 확인하고 들어갑니다. 사소한 설정도 테스트해 봐야 마음이 놓입니다.</td>
-</tr>
-<tr>
-<td width="230" valign="top"><b>🔍 원인을 끝까지 찾습니다</b></td>
-<td>장비를 복구해도 트래픽이 돌아오지 않던 장애에서 패킷 덤프와 로그를 대조해 링크 신호 전파 지연이 원인임을 증명했고, 데몬이 재시작되는 문제는 코어 덤프와 메모리 분석으로 코드 수준 원인까지 추적했습니다.</td>
-</tr>
-<tr>
-<td width="230" valign="top"><b>⚙️ 반복 작업은 줄입니다</b></td>
-<td>40개 테넌트의 방화벽과 VPN 설정을 손으로 하는 대신 생성 스크립트로 만들었고, 수천 개 룰 이관도 변환 도구를 직접 만들어 처리했습니다.</td>
-</tr>
-<tr>
-<td width="230" valign="top"><b>🎓 가르치며 정리합니다</b></td>
-<td>해외·국내 파트너에게 방화벽, IPS, 제로 트러스트(ZTNA)를 교육했습니다. 설명할 수 있어야 제대로 이해한 것이라고 생각합니다.</td>
-</tr>
-<tr>
-<td width="230" valign="top"><b>🌏 새로운 환경에 녹아듭니다</b></td>
-<td>통신사, 공공기관, 금융사 현장을 차례로 경험했고, 지금은 해외 본사 보안팀과 규제 해석을 맞춰 가며 일합니다.</td>
-</tr>
-</table>
-
-<br>
-
-## 🛡️ What I've built
-
-<div align="center">
-
-<table>
-<tr>
-<td width="25%" align="center"><h3>92 Gbps</h3>100G급 IPS<br>통신사 백본망<br><sub>이관 직후 55G → 92G</sub></td>
-<td width="25%" align="center"><h3>0건</h3>탐지 데몬 재시작<br><sub>원인을 코드 수준까지 추적해<br>패치로 해결</sub></td>
-<td width="25%" align="center"><h3>40 tenants</h3>멀티 테넌트 SASE<br><sub>방화벽·IPS·VPN 이중화,<br>설정 자동화</sub></td>
-<td width="25%" align="center"><h3>2분 49초</h3>정책 적용 시간<br><sub>10분 이상 걸리던 배포를<br>단축</sub></td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
-## 🧰 Tech
+**Security & Network** &nbsp; NGFW · IPS/IDS · WAF · DDoS 대응 · IPsec/SSL VPN · ZTNA · SASE · SD-WAN · 망분리 · L2/L3/L4 · HA/DR<br>
+**Cloud & Automation** &nbsp; AWS (VPC · ECS Fargate · Lambda · WAF) · Python · 설정 자동화 · Splunk · Wazuh XDR · YARA<br>
+**Compliance** &nbsp; 전자금융감독규정 · 망분리 규제 검토 · 신규 시스템 보안성 검토 · ISMS-P 감사 대응
 
 <p align="center">
-<img src="https://img.shields.io/badge/Palo%20Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Palo Alto"> <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet"> <img src="https://img.shields.io/badge/Switching%20%26%20Routing-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk"> <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge" alt="Wazuh"> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"> <img src="https://img.shields.io/badge/ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware">
+<img src="https://raw.githubusercontent.com/GeunYeongii/GeunYeongii/main/assets/skills.svg" alt="Palo Alto, Fortinet, Cisco, Splunk, Wireshark, Wazuh, ESXi, Linux, Python, Bash, AWS, Docker, Git">
 </p>
-
-| 영역 | 내용 |
-|---|---|
-| **Network Security** | NGFW · IPS/IDS · DDoS 대응 · WAF · IPsec/SSL VPN · ZTNA · SASE · SD-WAN · 망분리 |
-| **Network** | L2/L3/L4 스위칭 · 라우팅 · HA/DR 구성 · 인라인 구성 · 패킷 덤프 기반 장애 분석 |
-| **Cloud** | VPC · ECS Fargate · ALB · CloudFront · WAF · Lambda · Secrets Manager · CloudWatch |
-| **Detection & Automation** | Python · 설정 자동화 · Splunk · Wazuh XDR · YARA · MITRE ATT&CK |
-| **Compliance** | 전자금융감독규정 · 망분리 규제 검토 · 신규 시스템 보안성 검토 · ISMS-P 감사 대응 |
 
 <br>
 
