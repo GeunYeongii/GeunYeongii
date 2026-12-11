@@ -8,17 +8,6 @@
 I started my career as a **network security engineer** and now work as the **security officer for infrastructure at a financial company**.
 I analyze network packets to find what is actually going wrong, and I design security architecture that holds up under regulation and daily operations.
 
-🔍 **I read packets to find root causes**
-
-When a failover never recovered, I compared packet dumps with logs and traced it to a link-detection delay. When a detection daemon kept restarting, I followed core dumps and memory state down to the bug.
-
-🏗️ **I design security architecture inside regulation**
-
-I scope cloud security rollouts to what network separation rules allow, and plan how identity data and traffic move between zones.
-
-⚙️ **I automate repetitive work**
-
-Firewall and VPN settings for 40 tenants came from a generator script instead of manual configuration.
 
 ## 🛠️ Skills & Tools
 
