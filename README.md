@@ -30,11 +30,6 @@ Firewall and VPN settings for 40 tenants came from a generator script instead of
 <img src="https://raw.githubusercontent.com/GeunYeongii/GeunYeongii/main/assets/skills.svg" alt="Palo Alto, Fortinet, Cisco, Splunk, Wireshark, Wazuh, ESXi, Linux, Python, Bash, AWS, Docker, Git">
 </p>
 
-## 🎓 Education
-
-- **Sejong University**, B.S. in Information Protection (2020 – 2024)
-- NCP Certified Professional Security · Engineer Information Processing · ADsP · Network Administrator Level 2
-- KISA incident response training, completed every year since 2023
 
 <div align="center">
 
