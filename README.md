@@ -11,14 +11,9 @@ I analyze network packets to find what is actually going wrong, and I design sec
 
 ## 🛠️ Skills & Tools
 
-**Security & Network** &nbsp; NGFW · IPS/IDS · WAF · DDoS response · IPsec/SSL VPN · ZTNA · SASE · SD-WAN · network separation · L2/L3/L4 · HA/DR<br>
-**Cloud & Automation** &nbsp; AWS (VPC · ECS Fargate · Lambda · WAF) · Python · configuration automation · Splunk · Wazuh XDR · YARA<br>
+**Security & Network** &nbsp; NGFW · IPS/IDS · WAF · DDoS response · IPsec/SSL VPN · ZTNA · SASE · SD-WAN · L2/L3/L4 · HA/DR<br>
+**Cloud & Automation** &nbsp; AWS (VPC · ECS Fargate · Lambda · WAF) · configuration automation · Splunk · Wazuh XDR · YARA<br>
 **Compliance** &nbsp; Electronic Financial Supervision regulations · network separation reviews · security reviews for new systems · ISMS-P audit support
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/GeunYeongii/GeunYeongii/main/assets/skills.svg" alt="Palo Alto, Fortinet, Cisco, Splunk, Wireshark, Wazuh, ESXi, Linux, Python, Bash, AWS, Docker, Git">
-</p>
-
 
 <div align="center">
 
