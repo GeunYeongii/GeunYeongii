@@ -19,10 +19,11 @@ I analyze network packets to find what is actually going wrong, and I design sec
 **Compliance** &nbsp; Electronic Financial Supervision regulations · network separation reviews · security reviews for new systems · ISMS-P audit support
 
 ## 🔐 Open Source Contributions
-
+<div align="center">
+  
 ![Open Source Contributions](./contributions.svg)
 
-<div align="center">
+
 
 ![Profile views](https://komarev.com/ghpvc/?username=GeunYeongii&label=Profile%20views&color=2c5364&style=flat-square)
 
