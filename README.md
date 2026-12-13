@@ -1,3 +1,6 @@
+
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Gnyii's%20Github&fontSize=90&animation=blinking)
+
 # 👋 Hi, I'm Geun Yeong
 
 [![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/GeunYeongii)
