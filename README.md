@@ -8,22 +8,15 @@
 
 ## About me
 
-I started my career as a **network security engineer** and now work as the **security officer for infrastructure at a financial company**.
-I analyze network packets to find what is actually going wrong, and I design security architecture that holds up under regulation and daily operations.
+II spent nearly three years as a network security engineer, focusing on firewalls and IPS. Today I design and operate the security infrastructure at a financial company.
 
+In my spare time I contribute to open source security tools, mainly network detection and WAF rules (Zeek, OWASP CRS), plus reverse engineering and incident response tools (radare2, Velociraptor). I use Claude to quickly build, test and verify fixes, and I review each result before opening a PR.
 
-## 🛠️ Skills & Tools
-
-**Security & Network** &nbsp; NGFW · IPS/IDS · WAF · DDoS response · IPsec/SSL VPN · ZTNA · SASE · SD-WAN · L2/L3/L4 · HA/DR<br>
-**Cloud & Automation** &nbsp; AWS (VPC · ECS Fargate · Lambda · WAF) · configuration automation · Splunk · Wazuh XDR · YARA<br>
-**Compliance** &nbsp; Electronic Financial Supervision regulations · network separation reviews · security reviews for new systems · ISMS-P audit support
 
 ## 🔐 Open Source Contributions
 <div align="center">
   
 ![Open Source Contributions](./contributions.svg)
-
-
 
 ![Profile views](https://komarev.com/ghpvc/?username=GeunYeongii&label=Profile%20views&color=2c5364&style=flat-square)
 
