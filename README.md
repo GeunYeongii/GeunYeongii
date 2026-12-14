@@ -8,7 +8,7 @@
 
 ## About me
 
-II spent nearly three years as a network security engineer, focusing on firewalls and IPS. Today I design and operate the security infrastructure at a financial company.
+I spent nearly three years as a network security engineer, focusing on firewalls and IPS. Today I design and operate the security infrastructure at a financial company.
 
 In my spare time I contribute to open source security tools, mainly network detection and WAF rules (Zeek, OWASP CRS), plus reverse engineering and incident response tools (radare2, Velociraptor). I use Claude to quickly build, test and verify fixes, and I review each result before opening a PR.
 
