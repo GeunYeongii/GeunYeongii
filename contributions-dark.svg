@@ -1,48 +1,48 @@
-<svg width="480" height="617" viewBox="0 0 480 617" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open-Source Contributions: 64 merged pull requests across 29 repositories" class="oss-card-caughg6ni" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg width="480" height="617" viewBox="0 0 480 617" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open-Source Contributions: 69 merged pull requests across 32 repositories" class="oss-card-ca1rrwrl0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title>Open-Source Contributions</title>
-  <desc>64 merged pull requests across 29 repositories, OSS score 1220</desc>
+  <desc>69 merged pull requests across 32 repositories, OSS score 1330</desc>
   <style>
-    .oss-card-caughg6ni .bg-start { stop-color: #1a1b26; }
-    .oss-card-caughg6ni .bg-end { stop-color: #24283b; }
-    .oss-card-caughg6ni .card-bg { fill: #2d3348; }
-    .oss-card-caughg6ni .card-border { stroke: #414868; }
-    .oss-card-caughg6ni .icon-bg { fill: #414868; }
-    .oss-card-caughg6ni .title-text { fill: #c0caf5; }
-    .oss-card-caughg6ni .subtitle-text { fill: #9ece6a; }
-    .oss-card-caughg6ni .subtitle-icon { fill: #9ece6a; }
-    .oss-card-caughg6ni .card-title { fill: #c0caf5; }
-    .oss-card-caughg6ni .pr-number { fill: #7aa2f7; }
-    .oss-card-caughg6ni .card-text { fill: #565f89; }
-    .oss-card-caughg6ni .badge-bg { fill: #9ece6a; }
-    .oss-card-caughg6ni .badge-text { fill: #1a1b26; }
-    .oss-card-caughg6ni .date-icon { fill: #9ece6a; }
-    .oss-card-caughg6ni .date-text { fill: #565f89; }
+    .oss-card-ca1rrwrl0 .bg-start { stop-color: #1a1b26; }
+    .oss-card-ca1rrwrl0 .bg-end { stop-color: #24283b; }
+    .oss-card-ca1rrwrl0 .card-bg { fill: #2d3348; }
+    .oss-card-ca1rrwrl0 .card-border { stroke: #414868; }
+    .oss-card-ca1rrwrl0 .icon-bg { fill: #414868; }
+    .oss-card-ca1rrwrl0 .title-text { fill: #c0caf5; }
+    .oss-card-ca1rrwrl0 .subtitle-text { fill: #9ece6a; }
+    .oss-card-ca1rrwrl0 .subtitle-icon { fill: #9ece6a; }
+    .oss-card-ca1rrwrl0 .card-title { fill: #c0caf5; }
+    .oss-card-ca1rrwrl0 .pr-number { fill: #7aa2f7; }
+    .oss-card-ca1rrwrl0 .card-text { fill: #565f89; }
+    .oss-card-ca1rrwrl0 .badge-bg { fill: #9ece6a; }
+    .oss-card-ca1rrwrl0 .badge-text { fill: #1a1b26; }
+    .oss-card-ca1rrwrl0 .date-icon { fill: #9ece6a; }
+    .oss-card-ca1rrwrl0 .date-text { fill: #565f89; }
     @keyframes fadeIn {
       from { opacity: 0; }
       to { opacity: 1; }
     }
-    .oss-card-caughg6ni .card {
+    .oss-card-ca1rrwrl0 .card {
       animation: fadeIn 0.4s ease-out forwards;
       opacity: 0;
     }
-    .oss-card-caughg6ni .card-0 { animation-delay: 0s; }
-    .oss-card-caughg6ni .card-1 { animation-delay: 0.1s; }
-    .oss-card-caughg6ni .card-2 { animation-delay: 0.2s; }
-    .oss-card-caughg6ni .card-3 { animation-delay: 0.30000000000000004s; }
-    .oss-card-caughg6ni .card-4 { animation-delay: 0.4s; }
-    .oss-card-caughg6ni .card-5 { animation-delay: 0.5s; }
-    .oss-card-caughg6ni .card-6 { animation-delay: 0.6000000000000001s; }
-    .oss-card-caughg6ni .card-7 { animation-delay: 0.7000000000000001s; }
-    .oss-card-caughg6ni .card-8 { animation-delay: 0.8s; }
-    .oss-card-caughg6ni .card-9 { animation-delay: 0.9s; }
+    .oss-card-ca1rrwrl0 .card-0 { animation-delay: 0s; }
+    .oss-card-ca1rrwrl0 .card-1 { animation-delay: 0.1s; }
+    .oss-card-ca1rrwrl0 .card-2 { animation-delay: 0.2s; }
+    .oss-card-ca1rrwrl0 .card-3 { animation-delay: 0.30000000000000004s; }
+    .oss-card-ca1rrwrl0 .card-4 { animation-delay: 0.4s; }
+    .oss-card-ca1rrwrl0 .card-5 { animation-delay: 0.5s; }
+    .oss-card-ca1rrwrl0 .card-6 { animation-delay: 0.6000000000000001s; }
+    .oss-card-ca1rrwrl0 .card-7 { animation-delay: 0.7000000000000001s; }
+    .oss-card-ca1rrwrl0 .card-8 { animation-delay: 0.8s; }
+    .oss-card-ca1rrwrl0 .card-9 { animation-delay: 0.9s; }
   </style>
   <defs>
-    <linearGradient id="bgGrad-caughg6ni" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgGrad-ca1rrwrl0" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" class="bg-start"/>
       <stop offset="100%" class="bg-end"/>
     </linearGradient>
   </defs>
-  <rect width="480" height="617" fill="url(#bgGrad-caughg6ni)" rx="16"/>
+  <rect width="480" height="617" fill="url(#bgGrad-ca1rrwrl0)" rx="16"/>
   <g transform="translate(18, 23)">
     <text class="title-text" font-size="18" font-weight="700">
       Open-Source Contributions
@@ -50,13 +50,13 @@
     <g transform="translate(0, 26)">
       <svg width="16" height="16" viewBox="0 0 20 20"><g class="subtitle-icon"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></g></svg>
       <text class="subtitle-text" x="20" y="12" font-size="12" font-weight="600">
-        64 PRs Merged · 29 Repos
+        69 PRs Merged · 32 Repos
       </text>
     </g>
     <g transform="translate(364, 5)">
       <rect class="badge-bg" width="80" height="24" rx="12"/>
       <text class="badge-text" x="40" y="16" font-size="11" font-weight="800" text-anchor="middle">
-        Score: 1220
+        Score: 1330
       </text>
     </g>
   </g>
@@ -67,12 +67,232 @@
     <!-- Repo Icon -->
     <g transform="translate(14, 14)">
       <defs>
-        <clipPath id="circleView-caughg6ni-0">
+        <clipPath id="circleView-ca1rrwrl0-0">
           <circle cx="14" cy="14" r="14"/>
         </clipPath>
       </defs>
       <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-caughg6ni-0)"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAESElEQVR4nMyYaahVVRTHf1dNG216pj6aSIiSJ5EYSFQfgiajIotm0D4URBRFEUJSUdBAqBRNWmHaRANRFFEYRrzIBsgsIykrLBueZiJlPV89bmz4LdhtznvQufe921p3c89Za51z/mfvNe0zlvZRD3ATMAcYA3wViv8DJVB/AM1s3BnKTtPRwG/AI8BewEzgE0HOC6NO0T7AemAV0FC2GzAF+A74HZiufNR5vMDSss5VdhvwI9ANnKruY2Cc+lHl5QJIAC9T9hYwCBzj+VL1Cz0fFU6Rv6wIiHfULQLe9jj99nQGB4DTQjiSlPzsiQxYPo4AZni8DpjvNQcDP+uPxyobMV5QgIrxi4GBYJLsmSxwTnfpvwH2VdZ2Tkv0lw9PAHYCDwEXA5O0SUu6A3jZ85xv9LrVBlhb+SBnKcA1BZbTpGL5v/UFcn5M3ZIQtIuWW7qu9wGbQmFi/rIAnwBuBW4II2Cyy/uhy31SKFqlnsx/3vDhn4cSuL8AFmNyGMg/AY8DRwJ/Wm3GUBjV4ScrHp4AXKh+FtBfoU8zdaXVJv0uAWZ7fJc2l3tem7t822YFgATqXO2uqdDHWKkN2YxNtH6ncjhBWS2+wpscb7LNHxyBgKVsayZP413gxKJu/2BZnK3bVAUbVLzRUHwysAF4D9gewoye9f9v4HuPg1Me7I0TYD/98lCBx7NjFWrR1y7xvcXspIbgrCLF7MxSTIw0w/e4pNjZ7AHsb53e4qzW4vHZMuQjJeJpYeRybaywS/X3U3NfdxgX/JK2tfywy4tXFlH6SuECuyrANYepu/NdgeSHr2nbNYTtsJQibZvla5s3SmNNGAC3VACLka65o2L21qtfmvWTB4byv1DD2lvuNZqmlcR7Ax9U6POxsQjGXuV3myub+mUt2uQN3q/Ih8+5B0n7kKcqguhs4LACXPodBTwATAV+bSVIEr8KvOnxmRmAGC+q2900FPJBm9fD1VfxpdquCEEduraoBFsKgMsESLZc+Rgsrs+pT5sLQlCHDhFUlz4ZN23qS+E7BxS+utkAuch7BKfkfb72/Sb3lkpd+r0ArAWezgD028oHPZzpEviP3AKUfLtlc7F2V4eiFZqe1eFd+lrebs0bot0aMHjKFn+munXuodtCj/rQ+yz2faFwS5kDa1ohFrjEsYQpr57hyw2aqNtGU0wJKcneKohF+mCahQeLNHSVPpvz6ky/uNC1hebYtZR1eYUb9Yk2BqHrLSrEBuVr2hEYQ/HNBcAYO0zIUz1PL/J6FkjnKd88TOPQFmo4Yzm4pikmT74nFO7RZzs2K4QjyWP91JYD/EJdgI9OeoLN7oCVaFRpiWCaWTmM7uSUTn48CmpYxhKg55V9Zq6cZsWID0vjOvmNcK0zl/g4u5VuN1Hb3YN0lHr8crXQTyQ9VomUjM8Jo07TXOtz+GQa14WyFWpUi2vxDL8UNMyBq/6trsf/DAAnRJzVDGE3+gAAAABJRU5ErkJggg==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ca1rrwrl0-0)"/>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      cowrie/cowrie
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #40978
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      fix(commands): use the chain...
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Merged
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Jan 1, 2027
+      </text>
+    </g>
+  </g>
+  <g transform="translate(246, 76)" class="card card-1">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-ca1rrwrl0-1">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAESElEQVR4nMyYaahVVRTHf1dNG216pj6aSIiSJ5EYSFQfgiajIotm0D4URBRFEUJSUdBAqBRNWmHaRANRFFEYRrzIBsgsIykrLBueZiJlPV89bmz4LdhtznvQufe921p3c89Za51z/mfvNe0zlvZRD3ATMAcYA3wViv8DJVB/AM1s3BnKTtPRwG/AI8BewEzgE0HOC6NO0T7AemAV0FC2GzAF+A74HZiufNR5vMDSss5VdhvwI9ANnKruY2Cc+lHl5QJIAC9T9hYwCBzj+VL1Cz0fFU6Rv6wIiHfULQLe9jj99nQGB4DTQjiSlPzsiQxYPo4AZni8DpjvNQcDP+uPxyobMV5QgIrxi4GBYJLsmSxwTnfpvwH2VdZ2Tkv0lw9PAHYCDwEXA5O0SUu6A3jZ85xv9LrVBlhb+SBnKcA1BZbTpGL5v/UFcn5M3ZIQtIuWW7qu9wGbQmFi/rIAnwBuBW4II2Cyy/uhy31SKFqlnsx/3vDhn4cSuL8AFmNyGMg/AY8DRwJ/Wm3GUBjV4ScrHp4AXKh+FtBfoU8zdaXVJv0uAWZ7fJc2l3tem7t822YFgATqXO2uqdDHWKkN2YxNtH6ncjhBWS2+wpscb7LNHxyBgKVsayZP413gxKJu/2BZnK3bVAUbVLzRUHwysAF4D9gewoye9f9v4HuPg1Me7I0TYD/98lCBx7NjFWrR1y7xvcXspIbgrCLF7MxSTIw0w/e4pNjZ7AHsb53e4qzW4vHZMuQjJeJpYeRybaywS/X3U3NfdxgX/JK2tfywy4tXFlH6SuECuyrANYepu/NdgeSHr2nbNYTtsJQibZvla5s3SmNNGAC3VACLka65o2L21qtfmvWTB4byv1DD2lvuNZqmlcR7Ax9U6POxsQjGXuV3myub+mUt2uQN3q/Ih8+5B0n7kKcqguhs4LACXPodBTwATAV+bSVIEr8KvOnxmRmAGC+q2900FPJBm9fD1VfxpdquCEEduraoBFsKgMsESLZc+Rgsrs+pT5sLQlCHDhFUlz4ZN23qS+E7BxS+utkAuch7BKfkfb72/Sb3lkpd+r0ArAWezgD028oHPZzpEviP3AKUfLtlc7F2V4eiFZqe1eFd+lrebs0bot0aMHjKFn+munXuodtCj/rQ+yz2faFwS5kDa1ohFrjEsYQpr57hyw2aqNtGU0wJKcneKohF+mCahQeLNHSVPpvz6ky/uNC1hebYtZR1eYUb9Yk2BqHrLSrEBuVr2hEYQ/HNBcAYO0zIUz1PL/J6FkjnKd88TOPQFmo4Yzm4pikmT74nFO7RZzs2K4QjyWP91JYD/EJdgI9OeoLN7oCVaFRpiWCaWTmM7uSUTn48CmpYxhKg55V9Zq6cZsWID0vjOvmNcK0zl/g4u5VuN1Hb3YN0lHr8crXQTyQ9VomUjM8Jo07TXOtz+GQa14WyFWpUi2vxDL8UNMyBq/6trsf/DAAnRJzVDGE3+gAAAABJRU5ErkJggg==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ca1rrwrl0-1)"/>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      cowrie/cowrie
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #40977
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      fix(commands): show the defa...
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Merged
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Jan 1, 2027
+      </text>
+    </g>
+  </g>
+  <g transform="translate(18, 183)" class="card card-2">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-ca1rrwrl0-2">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <image href="data:image/png;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AMXFHGcZH4mgkKCSeByTVC3vN13PIMukJXZjGDJ0Az3x6V24zF+wjaKuz5vD4f2vvPY249OnkTepjAzgbnAJ/OoZ7aa2fZNGyEjIyOoq3JCXvodphmxJ5QgclcgHBbPAGTnv1zUkV9G0X2S8kZo0AVFCDCjP3gc9eQfcHFcVLMKifv6o+mrcMR9kvZT9+17fp/Whl4o2ippoWgmeJuqMQcdDTK9lNNXR8e04uzMnU7grZPsJyeDj/Pris3SbopqNsAV5uA2XwcbjjoeDxjj3zVS/1BtjR8/MMcVUtb3y5lZD8wPGWIxzx39OleVjYKcrnr4VOELM7HxJcSxTLcD91cyn91sGA6dOBk8f4fSp9FubwW+Z43MqMZHlcK2EyBnBznr0p88qO8N1brHG5PmpKYxkAjp93j+hHerzm2jhWa5fdbk7ra3Rl5YYHzYGTkDk4HT8K85czSglufaTqU4T+s1J+7YNSC/bmCMWUIgDEYzhB2qrilMjTM0jnLMSxPqTSYr6OlBwpqL6I/N69T2tWVTu2zlLrSvNzxWW/h+6Zv3bYrrGpE+9UOnGW50RxE4rQo6Zp+rW1sIW1ORYwchQinb9CQSPwrWt9PWNzI8kksp6vI24mpo+lTrThShB3ijKpiKtVWk9BBgUtFFanOf/2Q==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ca1rrwrl0-2)"/>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      passteque/gluetun
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #3676
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      fix(custom): remove indented...
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Merged
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Jan 1, 2027
+      </text>
+    </g>
+  </g>
+  <g transform="translate(246, 183)" class="card card-3">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-ca1rrwrl0-3">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">L</text>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      librenms/librenms
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #22065
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      Fix Cisco syslog messages wi...
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Bug Fix
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Jan 1, 2027
+      </text>
+    </g>
+  </g>
+  <g transform="translate(18, 290)" class="card card-4">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-ca1rrwrl0-4">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">S</text>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      scrapli/scrapligo
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #271
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      fix: apply WithDatastore to ...
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Merged
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Jan 1, 2027
+      </text>
+    </g>
+  </g>
+  <g transform="translate(246, 290)" class="card card-5">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-ca1rrwrl0-5">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAHDklEQVR4nMyYfVBU1xnGf7sLCwLbRWBBl3ElfhS1dowhSZ1OdGr8mKmita2OE2esiDUzNSgZR//IJB0nNm3aqa21oW1qZsSm1qaxfsQMrdrEGYcYrCIoWIWgCFl2Uwjssu4urLvsns652cMIRMFl6fi87Nxzn/uee9/7Pue893AMxBsZpLGIZZgw044DoS7EhvgH2EuQmzQwnSco4VUiCFq4gYjjM+JmKRjZwe95jeOYMSv60YIe2M5e3uQKWWQo+tFCEgZ+zUfs4SyJ6AddfUQwizm8S5jn2KaokUCnGg8NmYllbOCbFNJGHbe5zmmOESKsXIbgdSqYxNO8QB4e/IqOzyyWA/5JFvIt1rKSbRTzG2YysSinKLl4QfH8zsxOi/MZ53KucREvXtVtAJKIUMAP8NJMI7WKHj2mMYNy7LyL6P/9jZ6NFze6y8vLhdvtFr6QT0w8OdFJGZdIvI8yE8jQZP4ZpxQ1HIYfsFLKF3mbVDIJ4VI0OsYVjC8wHzx4kKtXr5KakEq+KT+LbJ6kgAXKbQD+i4s73GQq80khUdGjC/A7bCKbpxD0oSegaGmHWg+x4vsrmDNnDtc81yIXui58MWRmskj5DIGDBnSkMJkZinoQElTjS5GIgeW8HM2YCQMmdUnaBdcFXdtjbZypO0NlZ6U+EInGP52nlM8QuHBqx2ymcYN6RccW4GNMpYtPaeE6VnIZr721UV2W1tbbpv0GIJdZqjkEITza0cIERcUu8Sd8wkGeJ41uDBhp5Dj1lFHFfgLYlVsUPoiWjmSyFTkEgrvR1gA1YgtQ2jUa+Cv7NMHzWcs0VjOVx2mmkr+wkir2cJRiXNQAqbILEbzDPlM3jHojklhZDf9mO7P5Li+yhB1k87T2m8lqdBgJcwcDX1Hu1D2gjOiiLwGh6HGUGVR2hwB/4ueUMJkjvEAHl/pf8N7g/Ng5zC51OgRp0QWDeGCW42QZmNjFMa1wH8LFBl5OSWO8SX537ofX+Kfmv5A1ihq9xPeDCy+3OEszHyWe5OASDyvWwGUdJFbATyqgvGewlBZs0Ux/pqj4LBZK2EMm+doUsPMBR/gjXoJZMH4pFC2BrWmyMN0DP7R9CGUfwgEnfI4s4/upxcTj7MRG65BKMIoAD/EZh9lKPeetdiJzYfE8+F4+LNNBsvQxpKQw46WXMCQnc333bvq8/cMseANOXYLjV+C03UqIz+kihIhfgNvYRyXv7K6lZCasU7S0RLOZvOJivrpjB+OsVkkR6Oigae9ebr/1FsGuLuWqWQu8vxNWqvP4YDrTKWRjKfz2CIgKm03UlJSItqNHRcjvF/dDX2+vcLz3nqgtLRX/mDJFyL47oVzdNn6TpIkmIvS0gPEZwDx3LnPfeIPe3l5cXi/ZKV8+cd0+H+mLF2NduZK7nZ34m5txyPI/Qoy8Dkq7hcMOdbLpbWiQB86dO0dOTg7r1g1QXfvbsmULFouFiooKeYq3sVEeaGX4RULMyADTEQj/PSFB9AUCIhwOi7y8PDnYRW1trVJWNDU1CZ1OJ7KyskQgEBAiHBbHUlM1iSdBjrpffDOorZbw+uG26OvTMqLX69m0aZN27cCBA8qN8vJyhBCsX7+epKQk/K2thP1+gtDuhHblNybYBUdlJloPH9ay5XA4REJCgsjMzNSy1dfXJ3Jzc7Ws1tfXSxfhOHlSy94v4bS6z5hkMFom5MoFT502HLFarRQWFtLV1cWJEyc4c+YMDoeDefPmMXv2bO71vcnD/bMU06euGS7LhrumRlFs3rxZC07KbDab+zkF5dsM1YobM+RAhpTrRHq6NvilhFJWm80m9Hq9MBqNIj09Xfh8PjVnxPu5uZrEk2GSus+YSdwOLjf8J9TdTWdVlcYZDAZtskQiEYLBIEVFRaSmfrH0666rI+Bw0Auf2sH+UA+L1X4Er8uMnJo1SwQ9Hi1LdrtdGAwGYTKZREtLi6S0r8y/Cgq07JVCmeo/5jCD6U24Ih98bulSEb57V8YjqqurhdPplE0RCYXE+VWrtOD2Q4OF//PulhUm7odbMoCPV68W4WAwOuKENjYvFhVpwb0NbZP15JGKYWwjGoyFzLfpyfsztMhAKgsLNblDPp+oWrtWBefMh3y2sC2WrTfdw3YYYHJ3K5+v2/ZR9kqED8bD1KScHHQGAwGnU04K+09hceMGnmMCU/gFG1TXkSK2lFtIZypPMJs5LOAVTy76yxf54TcEi4x+/wS5UHXDjVdh0a3tbOJZfswdmvDQjlz0uPEMveloMygLUgHz+TZb+Rqr0A3a/NnHcvN5zpXCH4yQ/Ct43m0jkT10KJd+dFDNKX7HWd6hZ+B+T+wBrqCQSTwLhAkTwEWPXDhru34W0viYo1wZ9BmzYGENpXQTIKTtOiRiIoVkxmntIE4OU/agIP83AN+B/UBSzaSBAAAAAElFTkSuQmCC" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ca1rrwrl0-5)"/>
     </g>
 
     <!-- Repo Name & PR Number -->
@@ -104,19 +324,19 @@
       </text>
     </g>
   </g>
-  <g transform="translate(246, 76)" class="card card-1">
+  <g transform="translate(18, 397)" class="card card-6">
     <rect class="card-bg" width="216" height="95" rx="12"/>
     <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
 
     <!-- Repo Icon -->
     <g transform="translate(14, 14)">
       <defs>
-        <clipPath id="circleView-caughg6ni-1">
+        <clipPath id="circleView-ca1rrwrl0-6">
           <circle cx="14" cy="14" r="14"/>
         </clipPath>
       </defs>
       <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-caughg6ni-1)"/>
+      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ca1rrwrl0-6)"/>
     </g>
 
     <!-- Repo Name & PR Number -->
@@ -148,14 +368,14 @@
       </text>
     </g>
   </g>
-  <g transform="translate(18, 183)" class="card card-2">
+  <g transform="translate(246, 397)" class="card card-7">
     <rect class="card-bg" width="216" height="95" rx="12"/>
     <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
 
     <!-- Repo Icon -->
     <g transform="translate(14, 14)">
       <defs>
-        <clipPath id="circleView-caughg6ni-2">
+        <clipPath id="circleView-ca1rrwrl0-7">
           <circle cx="14" cy="14" r="14"/>
         </clipPath>
       </defs>
@@ -192,19 +412,19 @@
       </text>
     </g>
   </g>
-  <g transform="translate(246, 183)" class="card card-3">
+  <g transform="translate(18, 504)" class="card card-8">
     <rect class="card-bg" width="216" height="95" rx="12"/>
     <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
 
     <!-- Repo Icon -->
     <g transform="translate(14, 14)">
       <defs>
-        <clipPath id="circleView-caughg6ni-3">
+        <clipPath id="circleView-ca1rrwrl0-8">
           <circle cx="14" cy="14" r="14"/>
         </clipPath>
       </defs>
       <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">P</text>
+      <image href="data:image/png;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AMXFHGcZH4mgkKCSeByTVC3vN13PIMukJXZjGDJ0Az3x6V24zF+wjaKuz5vD4f2vvPY249OnkTepjAzgbnAJ/OoZ7aa2fZNGyEjIyOoq3JCXvodphmxJ5QgclcgHBbPAGTnv1zUkV9G0X2S8kZo0AVFCDCjP3gc9eQfcHFcVLMKifv6o+mrcMR9kvZT9+17fp/Whl4o2ippoWgmeJuqMQcdDTK9lNNXR8e04uzMnU7grZPsJyeDj/Pris3SbopqNsAV5uA2XwcbjjoeDxjj3zVS/1BtjR8/MMcVUtb3y5lZD8wPGWIxzx39OleVjYKcrnr4VOELM7HxJcSxTLcD91cyn91sGA6dOBk8f4fSp9FubwW+Z43MqMZHlcK2EyBnBznr0p88qO8N1brHG5PmpKYxkAjp93j+hHerzm2jhWa5fdbk7ra3Rl5YYHzYGTkDk4HT8K85czSglufaTqU4T+s1J+7YNSC/bmCMWUIgDEYzhB2qrilMjTM0jnLMSxPqTSYr6OlBwpqL6I/N69T2tWVTu2zlLrSvNzxWW/h+6Zv3bYrrGpE+9UOnGW50RxE4rQo6Zp+rW1sIW1ORYwchQinb9CQSPwrWt9PWNzI8kksp6vI24mpo+lTrThShB3ijKpiKtVWk9BBgUtFFanOf/2Q==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ca1rrwrl0-8)"/>
     </g>
 
     <!-- Repo Name & PR Number -->
@@ -236,14 +456,14 @@
       </text>
     </g>
   </g>
-  <g transform="translate(18, 290)" class="card card-4">
+  <g transform="translate(246, 504)" class="card card-9">
     <rect class="card-bg" width="216" height="95" rx="12"/>
     <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
 
     <!-- Repo Icon -->
     <g transform="translate(14, 14)">
       <defs>
-        <clipPath id="circleView-caughg6ni-4">
+        <clipPath id="circleView-ca1rrwrl0-9">
           <circle cx="14" cy="14" r="14"/>
         </clipPath>
       </defs>
@@ -262,226 +482,6 @@
     <!-- PR Title -->
     <text class="card-text" x="50" y="52" font-size="10">
       fix: [expansion:greynoise] S...
-    </text>
-
-    <!-- Contribution Type Badge -->
-    <g transform="translate(14, 70)">
-      <rect class="badge-bg" width="65" height="18" rx="4"/>
-      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
-        Merged
-      </text>
-    </g>
-
-    <!-- Date -->
-    <g transform="translate(85, 70)">
-      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
-      <text class="date-text" x="16" y="10" font-size="9">
-        Jan 1, 2027
-      </text>
-    </g>
-  </g>
-  <g transform="translate(246, 290)" class="card card-5">
-    <rect class="card-bg" width="216" height="95" rx="12"/>
-    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
-
-    <!-- Repo Icon -->
-    <g transform="translate(14, 14)">
-      <defs>
-        <clipPath id="circleView-caughg6ni-5">
-          <circle cx="14" cy="14" r="14"/>
-        </clipPath>
-      </defs>
-      <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-caughg6ni-5)"/>
-    </g>
-
-    <!-- Repo Name & PR Number -->
-    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
-      wapiti-scanner/wapi...
-    </text>
-    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
-      #1030
-    </text>
-
-    <!-- PR Title -->
-    <text class="card-text" x="50" y="52" font-size="10">
-      fix(ssl): scan targets with ...
-    </text>
-
-    <!-- Contribution Type Badge -->
-    <g transform="translate(14, 70)">
-      <rect class="badge-bg" width="65" height="18" rx="4"/>
-      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
-        Merged
-      </text>
-    </g>
-
-    <!-- Date -->
-    <g transform="translate(85, 70)">
-      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
-      <text class="date-text" x="16" y="10" font-size="9">
-        Jan 1, 2027
-      </text>
-    </g>
-  </g>
-  <g transform="translate(18, 397)" class="card card-6">
-    <rect class="card-bg" width="216" height="95" rx="12"/>
-    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
-
-    <!-- Repo Icon -->
-    <g transform="translate(14, 14)">
-      <defs>
-        <clipPath id="circleView-caughg6ni-6">
-          <circle cx="14" cy="14" r="14"/>
-        </clipPath>
-      </defs>
-      <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-caughg6ni-6)"/>
-    </g>
-
-    <!-- Repo Name & PR Number -->
-    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
-      wapiti-scanner/wapi...
-    </text>
-    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
-      #1029
-    </text>
-
-    <!-- PR Title -->
-    <text class="card-text" x="50" y="52" font-size="10">
-      fix(network_devices): read t...
-    </text>
-
-    <!-- Contribution Type Badge -->
-    <g transform="translate(14, 70)">
-      <rect class="badge-bg" width="65" height="18" rx="4"/>
-      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
-        Merged
-      </text>
-    </g>
-
-    <!-- Date -->
-    <g transform="translate(85, 70)">
-      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
-      <text class="date-text" x="16" y="10" font-size="9">
-        Jan 1, 2027
-      </text>
-    </g>
-  </g>
-  <g transform="translate(246, 397)" class="card card-7">
-    <rect class="card-bg" width="216" height="95" rx="12"/>
-    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
-
-    <!-- Repo Icon -->
-    <g transform="translate(14, 14)">
-      <defs>
-        <clipPath id="circleView-caughg6ni-7">
-          <circle cx="14" cy="14" r="14"/>
-        </clipPath>
-      </defs>
-      <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">H</text>
-    </g>
-
-    <!-- Repo Name & PR Number -->
-    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
-      hahwul/dalfox
-    </text>
-    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
-      #2024
-    </text>
-
-    <!-- PR Title -->
-    <text class="card-text" x="50" y="52" font-size="10">
-      fix(waf): detect FortiWeb by...
-    </text>
-
-    <!-- Contribution Type Badge -->
-    <g transform="translate(14, 70)">
-      <rect class="badge-bg" width="65" height="18" rx="4"/>
-      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
-        Merged
-      </text>
-    </g>
-
-    <!-- Date -->
-    <g transform="translate(85, 70)">
-      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
-      <text class="date-text" x="16" y="10" font-size="9">
-        Jan 1, 2027
-      </text>
-    </g>
-  </g>
-  <g transform="translate(18, 504)" class="card card-8">
-    <rect class="card-bg" width="216" height="95" rx="12"/>
-    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
-
-    <!-- Repo Icon -->
-    <g transform="translate(14, 14)">
-      <defs>
-        <clipPath id="circleView-caughg6ni-8">
-          <circle cx="14" cy="14" r="14"/>
-        </clipPath>
-      </defs>
-      <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-caughg6ni-8)"/>
-    </g>
-
-    <!-- Repo Name & PR Number -->
-    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
-      zmap/zdns
-    </text>
-    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
-      #659
-    </text>
-
-    <!-- PR Title -->
-    <text class="card-text" x="50" y="52" font-size="10">
-      Use the name server&apos;s port f...
-    </text>
-
-    <!-- Contribution Type Badge -->
-    <g transform="translate(14, 70)">
-      <rect class="badge-bg" width="65" height="18" rx="4"/>
-      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
-        Merged
-      </text>
-    </g>
-
-    <!-- Date -->
-    <g transform="translate(85, 70)">
-      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
-      <text class="date-text" x="16" y="10" font-size="9">
-        Jan 1, 2027
-      </text>
-    </g>
-  </g>
-  <g transform="translate(246, 504)" class="card card-9">
-    <rect class="card-bg" width="216" height="95" rx="12"/>
-    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
-
-    <!-- Repo Icon -->
-    <g transform="translate(14, 14)">
-      <defs>
-        <clipPath id="circleView-caughg6ni-9">
-          <circle cx="14" cy="14" r="14"/>
-        </clipPath>
-      </defs>
-      <circle class="icon-bg" cx="14" cy="14" r="14"/>
-      <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-caughg6ni-9)"/>
-    </g>
-
-    <!-- Repo Name & PR Number -->
-    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
-      zmap/zdns
-    </text>
-    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
-      #660
-    </text>
-
-    <!-- PR Title -->
-    <text class="card-text" x="50" y="52" font-size="10">
-      Infer the IP version from th...
     </text>
 
     <!-- Contribution Type Badge -->
